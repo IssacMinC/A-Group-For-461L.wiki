@@ -6,12 +6,10 @@ Team Members: Issac Chawdhury, Mingi Hong, Vivek Mahapatra, Rayan Tejani, and Ra
 
 Sprint Velocity:
 
-Collaboration Tools:
+Collaboration Tools: GitHub Issues, Discord
 
-Implementation Methodology:
+Implementation Methodology: React (Material UI Library), MongoDB, Python (Django Library)
 
-Features:
-
-Initial Work Items:
+Features / Initial Work Items: https://github.com/IssacMinC/A-Group-For-461L/issues
 
 High-Level Sketch:
