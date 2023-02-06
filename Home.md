@@ -4,7 +4,7 @@ Welcome to the A-Group-For-461L wiki!
 
 Team Members: Issac Chawdhury, Mingi Hong, Vivek Mahapatra, Rayan Tejani, and Ranit Gupta
 
-Sprint Velocity:
+Sprint Velocity: Weekly Sprints (10 items/sprint)
 
 Collaboration Tools: GitHub Issues, Discord
 
