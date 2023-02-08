@@ -12,6 +12,6 @@ Implementation Methodology: React (Material UI Library), MongoDB, Python (Django
 
 Features / Initial Work Items: https://github.com/IssacMinC/A-Group-For-461L/issues
 
-High-Level Sketch: https://drive.google.com/file/d/1rtTq6LGTg7fj8XhRsoVuu0l-Uen-p729/view?usp=sharing
+High-Level Sketch: https://drive.google.com/file/d/1PocjgKIlSBtm05J2bCVzv3u3r7dpJk8Q/view?usp=share_link
 
 ![461L](https://user-images.githubusercontent.com/70409154/217092956-7f54b592-5b21-4830-ae08-b31791093600.png)
